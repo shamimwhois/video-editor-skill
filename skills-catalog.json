@@ -1,23 +1,47 @@
 {
   "name": "video-editor-skill",
-  "displayName": "Video Editor Skill — Pro Video Production, Course & Multi-Format Editing Studio",
-  "version": "1.0.0",
+  "displayName": "Video Editor Skill — Complete Pro Video, Audio, VFX, Course & MCP Studio",
+  "version": "2.0.0",
   "repository": "https://github.com/shamimwhois/video-editor-skill",
   "license": "MIT",
+  "mcp": {
+    "serverName": "video-editor-mcp",
+    "configFile": "mcp_config.json",
+    "entrypoint": "scripts/video-editor-mcp.mjs",
+    "tools": [
+      "video_probe_media",
+      "video_calc_pacing",
+      "video_design_transitions",
+      "video_audio_dsp_plan",
+      "video_screen_record_plan",
+      "video_color_and_vfx_plan",
+      "video_validate_timeline",
+      "video_run_qc",
+      "video_build_chapters_and_srt",
+      "video_scaffold_project"
+    ]
+  },
   "bundles": {
     "full": [
       "video-production-pipeline",
       "course-and-tutorial-production",
       "playwright-screen-capture",
+      "desktop-terminal-and-webcam-recording",
       "motion-graphics-and-code-review",
+      "transitions-vfx-and-color-grading",
+      "voice-recording-and-audio-fx",
       "audio-sound-design-and-mastering",
+      "kinetic-captions-and-subtitles",
       "multi-format-reels-and-ffmpeg",
+      "ai-smart-editing-and-podcast-studio",
       "video-qc-and-delivery"
     ],
     "promo": [
       "video-production-pipeline",
       "playwright-screen-capture",
       "motion-graphics-and-code-review",
+      "transitions-vfx-and-color-grading",
+      "voice-recording-and-audio-fx",
       "audio-sound-design-and-mastering",
       "multi-format-reels-and-ffmpeg",
       "video-qc-and-delivery"
@@ -25,9 +49,24 @@
     "course": [
       "video-production-pipeline",
       "course-and-tutorial-production",
+      "desktop-terminal-and-webcam-recording",
       "playwright-screen-capture",
       "motion-graphics-and-code-review",
+      "voice-recording-and-audio-fx",
       "audio-sound-design-and-mastering",
+      "kinetic-captions-and-subtitles",
+      "video-qc-and-delivery"
+    ],
+    "audio": [
+      "voice-recording-and-audio-fx",
+      "audio-sound-design-and-mastering",
+      "video-qc-and-delivery"
+    ],
+    "vfx": [
+      "motion-graphics-and-code-review",
+      "transitions-vfx-and-color-grading",
+      "kinetic-captions-and-subtitles",
+      "multi-format-reels-and-ffmpeg",
       "video-qc-and-delivery"
     ]
   },
@@ -42,13 +81,19 @@
       "name": "course-and-tutorial-production",
       "path": "skills/course-and-tutorial-production/SKILL.md",
       "category": "Education & Courses",
-      "summary": "Complete online course and technical tutorial editing workflow: curriculum blueprinting, lesson beat templates, slow readable code walkthroughs, captions, chapters, and thumbnails."
+      "summary": "Complete online course and technical tutorial editing workflow: curriculum blueprinting, 6-beat lesson templates, slow readable code walkthroughs, captions, chapters, and thumbnails."
     },
     {
       "name": "playwright-screen-capture",
       "path": "skills/playwright-screen-capture/SKILL.md",
       "category": "Capture",
-      "summary": "Studio-grade Playwright Chromium screen capture for 16:9 desktop and 9:16 mobile with injected cursor/touch ripples, real before-vs-after execution proofs, and CFR normalization."
+      "summary": "Studio-grade Playwright Chromium browser recording for 16:9 desktop and 9:16 mobile with injected cursor/touch ripples, real before-vs-after execution proofs, and CFR normalization."
+    },
+    {
+      "name": "desktop-terminal-and-webcam-recording",
+      "path": "skills/desktop-terminal-and-webcam-recording/SKILL.md",
+      "category": "Capture",
+      "summary": "Native OS desktop, window, region, terminal (VHS/asciinema), and webcam recording across Windows/macOS/Linux with OBS dual-canvas sync and GPU hardware encoders."
     },
     {
       "name": "motion-graphics-and-code-review",
@@ -57,10 +102,28 @@
       "summary": "Deterministic HyperFrames + GSAP compositions, .cam-wrap zoom choreography, 115-140 px/s slow code walkthroughs, before-vs-after split diffs, spotlight callouts, and lower-thirds."
     },
     {
+      "name": "transitions-vfx-and-color-grading",
+      "path": "skills/transitions-vfx-and-color-grading/SKILL.md",
+      "category": "VFX & Color",
+      "summary": "30+ FFmpeg xfade & GSAP clip-path transitions, J/L-cuts, green-screen chroma key + despill, spotlight blur, split screens, optical-flow speed ramps, stabilization, and Rec.709 color grading."
+    },
+    {
+      "name": "voice-recording-and-audio-fx",
+      "path": "skills/voice-recording-and-audio-fx/SKILL.md",
+      "category": "Audio Production",
+      "summary": "Multi-OS microphone recording, broadcast vocal DSP cleanup chain, creative audio FX (reverb, radio, pitch, reverse), local lavfi SFX synthesis, BPM beat-grid syncing, and voice-carved BGM mixing."
+    },
+    {
       "name": "audio-sound-design-and-mastering",
       "path": "skills/audio-sound-design-and-mastering/SKILL.md",
-      "category": "Audio & SFX",
-      "summary": "Multi-lane zero-overlap audio architecture, sonic-peak aligned SFX, voiceover sidechain ducking, two-pass EBU R128 loudnorm (-16/-14 LUFS), and AUDIO-CREDITS.md provenance."
+      "category": "Audio Mastering",
+      "summary": "4-lane zero-overlap audio architecture, sonic-peak aligned SFX, seamless bar-aligned music looping, sidechain ducking, two-pass EBU R128 loudnorm (-16/-14 LUFS), and AUDIO-CREDITS.md."
+    },
+    {
+      "name": "kinetic-captions-and-subtitles",
+      "path": "skills/kinetic-captions-and-subtitles/SKILL.md",
+      "category": "Captions",
+      "summary": "Whisper word-level transcription, viral active-word ASS karaoke Reels captions, ergonomic SRT/VTT (<=42 chars/line, <=17 chars/s), bilingual tracks, and HarfBuzz Bengali/Arabic/Indic shaping."
     },
     {
       "name": "multi-format-reels-and-ffmpeg",
@@ -69,22 +132,38 @@
       "summary": "Native dual-format 16:9 widescreen + 9:16 vertical Reels/Shorts/TikTok + 1:1 square production, platform safe-zone geometry, and cross-platform FFmpeg filter_complex recipes."
     },
     {
+      "name": "ai-smart-editing-and-podcast-studio",
+      "path": "skills/ai-smart-editing-and-podcast-studio/SKILL.md",
+      "category": "AI Editing",
+      "summary": "Automated jump-cut silence removal, long-form to viral Shorts/Reels auto-clipping, multi-cam active-speaker switching, DaVinci/Premiere CMX 3600 EDL export, and GPU encoding matrix."
+    },
+    {
       "name": "video-qc-and-delivery",
       "path": "skills/video-qc-and-delivery/SKILL.md",
       "category": "Quality Assurance",
-      "summary": "Automated pre-delivery QC gate: ffprobe codec verification, EBU R128 loudness audit, black/freeze/silence scans, 4x3 contact sheets, keyframe inspection, and delivery bundle packaging."
+      "summary": "Automated pre-delivery QC gate: ffprobe codec verification, EBU R128 loudness audit, black/silence scans, 4x3 contact sheets, keyframe inspection, and delivery bundle packaging."
     }
   ],
   "agents": [
     {
       "name": "video-director-editor",
       "path": "agents/video-director-editor.md",
-      "role": "Full-Pipeline Video Director, Course Producer & Motion Editor"
+      "role": "Full-Pipeline Video Director, VFX/Transition Editor, Capture Choreographer & Producer"
     },
     {
       "name": "video-qc-auditor",
       "path": "agents/video-qc-auditor.md",
-      "role": "Read-Only Broadcast Video, Pacing, Safe-Zone & Audio QC Auditor"
+      "role": "Read-Only Broadcast Video, Timeline, Audio Loudness, Safe-Zone & Visual QC Auditor"
+    },
+    {
+      "name": "audio-sound-engineer",
+      "path": "agents/audio-sound-engineer.md",
+      "role": "Broadcast Audio Recording, Vocal DSP Cleanup, SFX Synthesis & EBU R128 Mastering Engineer"
+    },
+    {
+      "name": "course-and-reels-producer",
+      "path": "agents/course-and-reels-producer.md",
+      "role": "Online Course Curriculum Architect, Kinetic Caption Designer & Viral Reels Producer"
     }
   ],
   "rules": ["rules/AGENTS.md"],

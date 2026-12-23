@@ -1,6 +1,6 @@
 {
   "name": "video-editor-skill-marketplace",
-  "description": "Official marketplace catalog for Video Editor Skill — Pro Video Production, Course & Multi-Format Editing Studio.",
+  "description": "Official marketplace catalog for Video Editor Skill v2.0.0 — Complete Pro Video, Audio, VFX, Course & MCP Studio.",
   "owner": {
     "name": "Shamim",
     "url": "https://github.com/shamimwhois"
@@ -8,8 +8,8 @@
   "plugins": [
     {
       "name": "video-editor-skill",
-      "description": "End-to-end AI video production, course/tutorial editing, Playwright live capture, HyperFrames + GSAP programmable motion graphics, slow readable code reviews, broadcast EBU R128 sound design, dual-format 16:9 + 9:16 Reels mastering, and automated visual QC.",
-      "version": "1.0.0",
+      "description": "12 video/audio/VFX/course skills, 4 studio agents, 15 guardrails & 10-tool local MCP server covering screen/audio recording, transitions, VFX, color grading, vocal DSP, SFX synthesis, BGM beat-syncing, kinetic captions, AI jump-cut/podcast editing, dual-format Reels & broadcast QC.",
+      "version": "2.0.0",
       "source": "./",
       "author": {
         "name": "Shamim",

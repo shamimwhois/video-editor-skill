@@ -4,7 +4,7 @@ description: "Broadcast-grade video sound design and mastering: 4-lane zero-over
 license: MIT
 metadata:
   author: shamimwhois
-  version: "1.0.0"
+  version: "2.0.0"
   category: audio-mastering
 ---
 

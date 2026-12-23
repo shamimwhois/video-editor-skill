@@ -1,8 +1,8 @@
 {
   "name": "video-editor-skill",
-  "displayName": "Video Editor Skill — Pro Video Production, Course & Multi-Format Editing Studio",
-  "version": "1.0.0",
-  "description": "End-to-end AI video production, course/tutorial editing, Playwright live capture, HyperFrames + GSAP programmable motion graphics, slow readable code reviews, broadcast EBU R128 sound design, dual-format 16:9 + 9:16 Reels mastering, and automated frame-accurate visual QC.",
+  "displayName": "Video Editor Skill — Complete Pro Video, Audio, VFX, Course & MCP Studio",
+  "version": "2.0.0",
+  "description": "All-in-one AI video editing, screen/webcam/terminal recording, 30+ transitions & VFX, Rec.709 color grading, microphone recording & vocal DSP FX, local SFX synthesis, BGM beat-syncing, kinetic captions, AI jump-cut/podcast editing, course production, dual-format 16:9 + 9:16 Reels, 10-tool local MCP server, and automated visual QC.",
   "logo": "assets/logo.svg",
   "author": {
     "name": "Shamim",
@@ -14,8 +14,8 @@
   },
   "homepage": "https://github.com/shamimwhois/video-editor-skill#readme",
   "suggestedPrompts": [
-    "Produce a complete 16:9 promo film and 9:16 mobile reel for this app with live Playwright capture, slow before-vs-after code reviews, peak-aligned SFX, and visual QC",
-    "Design and produce a structured video course module with lesson beat sheets, slow readable code walkthroughs, chapters.txt, SRT/VTT captions, and -16 LUFS audio mastering",
-    "Audit my rendered MP4 with the video QC checklist: check ffprobe specs, EBU R128 loudness, black frames, mobile safe zones, and generate a 4x3 visual contact sheet"
+    "Produce a complete 16:9 launch film and 9:16 mobile reel using screen capture, smooth transitions, slow code diffs, synthesized SFX, BGM beat-sync, and automated visual QC",
+    "Clean my raw microphone voiceover with broadcast vocal DSP, midrange-carved BGM sidechain ducking, two-pass -16 LUFS mastering, and generate chapters plus Bengali/English captions",
+    "Plan a full desktop/webcam screen recording, apply green-screen chroma key or spotlight blur VFX with Rec.709 color grading, and audit the rendered MP4 with video-editor-mcp"
   ]
 }

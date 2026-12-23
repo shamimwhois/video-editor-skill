@@ -1,7 +1,7 @@
 {
   "name": "video-editor-skill",
-  "version": "1.0.0",
-  "description": "End-to-end AI video production, course/tutorial editing, Playwright live capture, HyperFrames + GSAP programmable motion graphics, slow readable code reviews, broadcast EBU R128 sound design, dual-format 16:9 + 9:16 Reels mastering, and automated visual QC.",
+  "version": "2.0.0",
+  "description": "All-in-one AI video editing studio & 10-tool local MCP server: 12 skills, 4 agents, 15 guardrails covering screen/webcam/terminal recording, 30+ transitions & VFX, color grading, mic recording & vocal DSP FX, local SFX synthesis, BGM beat-syncing, kinetic captions, AI jump-cut/podcast editing, course production, dual-format Reels & automated visual QC.",
   "author": {
     "name": "Shamim",
     "url": "https://github.com/shamimwhois"
@@ -13,26 +13,28 @@
     "video-editing",
     "video-production",
     "course-production",
-    "hyperframes",
+    "screen-recording",
+    "audio-recording",
+    "transitions",
+    "vfx",
+    "color-grading",
+    "mcp-server",
     "ffmpeg",
-    "playwright",
-    "gsap",
-    "reels",
     "codex",
     "skills"
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "Video Editor Skill — Pro Video & Course Studio",
-    "shortDescription": "Complete AI video editing, course production, Playwright capture, GSAP motion & broadcast QC studio",
-    "longDescription": "Zero-dependency cross-IDE plugin encoding the complete professional video production and course editing lifecycle: pre-production beat sheets, Playwright live app/terminal capture with studio cursor & touch choreography, HyperFrames + GSAP seekable motion compositions, slow readable 115-140 px/s code walkthroughs and split diffs, zero-overlap peak-aligned SFX and two-pass EBU R128 loudnorm audio mastering, native dual-format 16:9 + 9:16 mobile Reels with safe zones, and automated ffprobe + contact-sheet visual QC.",
+    "displayName": "Video Editor Skill — Complete Pro Video & MCP Studio",
+    "shortDescription": "12 skills, 4 agents & 10-tool MCP server for complete AI video, audio, VFX & course editing",
+    "longDescription": "Zero-dependency cross-IDE plugin and 10-tool local stdio MCP server encoding the complete professional video editing, audio recording, VFX, and online course production stack: OS/browser/webcam/terminal capture, 30+ transitions, chroma key, spotlight blur, optical-flow speed ramps, Rec.709 color grading, vocal cleanup DSP, creative audio FX, local lavfi SFX synthesis, BGM beat-grid ducking, kinetic captions with HarfBuzz shaping, AI jump-cut/podcast editing, dual-format 16:9 + 9:16 Reels, and automated broadcast QC.",
     "developerName": "Shamim (shamimwhois)",
     "category": "Creative & Media",
     "capabilities": ["Interactive", "Read", "Write"],
     "defaultPrompt": [
-      "Produce a 16:9 promo film and 9:16 mobile reel with live Playwright capture, slow code diffs, and peak-aligned SFX.",
-      "Design a complete video course module with beat sheets, readable code walkthroughs, chapters.txt, and SRT/VTT captions.",
-      "Run the full video QC gate on my rendered MP4 and generate a 4x3 visual contact sheet."
+      "Produce a 16:9 promo film and 9:16 mobile reel with screen capture, smooth transitions, slow code diffs, synthesized SFX, BGM beat-sync, and visual QC.",
+      "Clean my raw microphone voiceover with broadcast vocal DSP, midrange-carved BGM ducking, -16 LUFS mastering, and generate chapters plus captions.",
+      "Audit my rendered MP4 and HyperFrames timeline with video-editor-mcp."
     ],
     "websiteURL": "https://github.com/shamimwhois/video-editor-skill",
     "brandColor": "#F43F5E",

@@ -1,7 +1,7 @@
 {
   "name": "video-editor-skill",
-  "version": "1.0.0",
-  "description": "Universal Multi-IDE AI Video Production, Course Editing, Playwright Live Capture, HyperFrames + GSAP Motion Graphics, Broadcast Sound Design, Dual-Format 16:9 + 9:16 Reels & Visual QC Plugin (Antigravity, Claude Code, Cursor, Codex, OpenCode, Gemini CLI & npx skills add).",
+  "version": "2.0.0",
+  "description": "Universal Multi-IDE AI Video Editing Studio & 10-Tool Zero-Dependency MCP Server: 12 skills, 4 agents, 15 guardrails covering desktop/browser/webcam/terminal recording, 30+ transitions & VFX, color grading, mic recording & vocal DSP FX, local SFX synthesis, BGM beat-grid ducking, kinetic captions, AI jump-cut/podcast editing, course production, dual-format 16:9 + 9:16 Reels & visual QC.",
   "type": "module",
   "license": "MIT",
   "author": {
@@ -19,16 +19,20 @@
   "main": "./index.js",
   "exports": {
     ".": "./index.js",
-    "./catalog": "./skills-catalog.json"
+    "./catalog": "./skills-catalog.json",
+    "./engine": "./lib/video-studio-engine.mjs"
   },
   "bin": {
-    "video-editor-skill": "./bin/video-editor-skill.mjs"
+    "video-editor-skill": "./bin/video-editor-skill.mjs",
+    "video-editor-mcp": "./scripts/video-editor-mcp.mjs"
   },
   "files": [
     "bin/",
+    "lib/",
     "index.js",
     "skills-catalog.json",
     "plugin.json",
+    "mcp_config.json",
     "gemini-extension.json",
     "AGENTS.md",
     "GEMINI.md",
@@ -50,8 +54,11 @@
   ],
   "scripts": {
     "validate": "node scripts/validate-plugin.mjs",
+    "mcp": "node scripts/video-editor-mcp.mjs",
     "list-skills": "node bin/video-editor-skill.mjs list",
     "pacing": "node bin/video-editor-skill.mjs pacing",
+    "beatgrid": "node bin/video-editor-skill.mjs beatgrid",
+    "synth-sfx": "node bin/video-editor-skill.mjs synth-sfx",
     "scaffold": "node bin/video-editor-skill.mjs scaffold"
   },
   "engines": {
@@ -61,14 +68,20 @@
     "video-editing",
     "video-production",
     "course-production",
+    "screen-recording",
+    "audio-recording",
+    "audio-effects",
+    "transitions",
+    "vfx",
+    "color-grading",
+    "kinetic-captions",
+    "podcast-editing",
+    "mcp-server",
     "hyperframes",
     "ffmpeg",
     "playwright",
     "gsap",
-    "motion-graphics",
     "reels",
-    "shorts",
-    "sound-design",
     "loudnorm",
     "agent-skills",
     "antigravity-plugin",

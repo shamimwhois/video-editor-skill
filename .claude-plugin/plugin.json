@@ -1,7 +1,7 @@
 {
   "name": "video-editor-skill",
-  "version": "1.0.0",
-  "description": "End-to-end AI video production, course & tutorial editing, Playwright live capture, HyperFrames + GSAP programmable motion graphics, slow readable code reviews, broadcast EBU R128 sound design, dual-format 16:9 + 9:16 Reels mastering, and automated frame-accurate visual QC.",
+  "version": "2.0.0",
+  "description": "All-in-one AI video editing plugin & 10-tool zero-dependency MCP server: 12 skills, 4 agents, 15 guardrails covering screen/webcam/terminal recording, 30+ transitions & VFX, color grading, mic recording & vocal DSP FX, local SFX synthesis, BGM beat-syncing, kinetic captions, AI jump-cut/podcast editing, course production, dual-format 16:9 + 9:16 Reels & visual QC.",
   "author": {
     "name": "Shamim",
     "url": "https://github.com/shamimwhois"
@@ -13,11 +13,15 @@
     "video-editing",
     "video-production",
     "course-production",
+    "screen-recording",
+    "audio-recording",
+    "transitions",
+    "vfx",
+    "color-grading",
+    "mcp-server",
     "hyperframes",
     "ffmpeg",
     "playwright",
-    "gsap",
-    "reels",
-    "sound-design"
+    "reels"
   ]
 }

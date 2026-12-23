@@ -1,0 +1,27 @@
+{
+  "project": "Multi-Cam Tech Podcast & Viral Shorts Pipeline",
+  "version": "2.0.0",
+  "cameras": [
+    { "id": "cam-host", "role": "Host Close-Up", "mic": "mic-host-48khz.wav" },
+    { "id": "cam-guest", "role": "Guest Close-Up", "mic": "mic-guest-48khz.wav" },
+    { "id": "cam-wide", "role": "Wide Two-Shot", "mic": "mix-master.wav" }
+  ],
+  "switchingRules": {
+    "minShotHoldSec": 2.5,
+    "activeSpeakerLeadDb": 4.0,
+    "wideShotFallbackIntervalSec": 30
+  },
+  "repurposeShorts": {
+    "targetCount": 4,
+    "clipLengthSec": [45, 60],
+    "aspectRatio": "9:16",
+    "captionsFormat": "ass-karaoke",
+    "targetLufs": -14.0
+  },
+  "acts": [
+    { "id": "cold-open", "title": "Best 15s Highlight Teaser", "startSec": 0, "durationSec": 15 },
+    { "id": "intro-sting", "title": "Podcast Logo Sting & Guest Intro", "startSec": 15, "durationSec": 8 },
+    { "id": "main-interview", "title": "Active-Speaker Multi-Cam Interview", "startSec": 23, "durationSec": 1800 },
+    { "id": "outro-cta", "title": "Summary, Links & Subscribe End Card", "startSec": 1823, "durationSec": 12 }
+  ]
+}

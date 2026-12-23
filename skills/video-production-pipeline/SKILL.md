@@ -4,7 +4,7 @@ description: "Master 7-stage end-to-end AI video production and editing orchestr
 license: MIT
 metadata:
   author: shamimwhois
-  version: "1.0.0"
+  version: "2.0.0"
   category: video-production
 ---
 

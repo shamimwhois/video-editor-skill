@@ -1,0 +1,36 @@
+{
+  "version": "2.0.0",
+  "recordingStandards": {
+    "sampleRateHz": 48000,
+    "bitDepth": 24,
+    "channels": 1,
+    "peakHeadroomDbfs": [-12, -6],
+    "roomToneLeadSec": 5
+  },
+  "presets": {
+    "broadcast-voice": {
+      "description": "Clean studio voiceover for courses, tutorials, and product demos",
+      "filter": "highpass=f=80,afftdn=nr=12:nf=-28:tn=1,agate=threshold=0.012:ratio=2.5:attack=10:release=180,equalizer=f=240:t=q:w=1.4:g=-3.0,equalizer=f=3200:t=q:w=1.2:g=2.5,treble=g=1.5:f=10000,deesser=i=0.35:m=0.5:f=0.5:s=o,acompressor=threshold=-18dB:ratio=3.2:attack=8:release=110:makeup=3,alimiter=limit=0.89:attack=5:release=50"
+    },
+    "podcast-warmth": {
+      "description": "Warm proximity-rich podcast and interview voice chain",
+      "filter": "highpass=f=75,afftdn=nr=10:nf=-30,bass=g=3:f=110,equalizer=f=300:t=q:w=1.2:g=-2.5,equalizer=f=4500:t=q:w=1.4:g=2.0,acompressor=threshold=-17dB:ratio=3:attack=10:release=120:makeup=2.5,alimiter=limit=0.89"
+    },
+    "cinematic-reverb": {
+      "description": "Subtle warm studio room reverb for trailers and title intros",
+      "filter": "aecho=0.8:0.88:35|70:0.25|0.12"
+    },
+    "radio-comms": {
+      "description": "Band-limited walkie-talkie / radio alert vocal effect",
+      "filter": "highpass=f=320,lowpass=f=3100,acrusher=bits=10:mode=log:aa=1,acompressor=threshold=-22dB:ratio=6"
+    },
+    "bgm-under-voice": {
+      "description": "Midrange-carved BGM bed ready for sidechain ducking under narration",
+      "filter": "equalizer=f=2200:t=q:w=0.9:g=-3.5,volume=-14dB"
+    }
+  },
+  "loudnessTargets": {
+    "youtubeAndCourse": { "I": -16.0, "TP": -1.5, "LRA": 11 },
+    "reelsAndShorts": { "I": -14.0, "TP": -1.0, "LRA": 9 }
+  }
+}

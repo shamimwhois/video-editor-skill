@@ -4,7 +4,7 @@ description: "Dual-format video mastering for 16:9 widescreen (1920x1080) and na
 license: MIT
 metadata:
   author: shamimwhois
-  version: "1.0.0"
+  version: "2.0.0"
   category: multi-format
 ---
 

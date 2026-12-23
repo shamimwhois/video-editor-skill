@@ -4,7 +4,7 @@ description: "Mandatory pre-delivery video quality assurance gate: HyperFrames l
 license: MIT
 metadata:
   author: shamimwhois
-  version: "1.0.0"
+  version: "2.0.0"
   category: quality-assurance
 ---
 

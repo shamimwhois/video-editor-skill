@@ -1,8 +1,8 @@
 {
   "name": "video-editor-skill",
-  "displayName": "Video Editor Skill — Pro Video Production, Course & Multi-Format Editing Studio",
-  "version": "1.0.0",
-  "description": "End-to-end AI video production, course/tutorial editing, Playwright live capture, HyperFrames + GSAP programmable motion graphics, slow readable code reviews, broadcast EBU R128 sound design, dual-format 16:9 + 9:16 Reels mastering, and automated visual QC.",
+  "displayName": "Video Editor Skill — Complete Pro Video, Audio, VFX, Course & MCP Studio",
+  "version": "2.0.0",
+  "description": "12 video/audio/VFX/course skills, 4 studio agents, 15 guardrails & 10-tool zero-dependency MCP server covering screen/webcam/terminal recording, 30+ transitions & VFX, Rec.709 color grading, mic recording & vocal DSP FX, local SFX synthesis, BGM beat-syncing, kinetic captions, AI jump-cut/podcast editing, dual-format Reels & automated visual QC.",
   "author": {
     "name": "Shamim",
     "url": "https://github.com/shamimwhois"
@@ -14,11 +14,14 @@
     "video-editing",
     "video-production",
     "course-production",
-    "hyperframes",
+    "screen-recording",
+    "audio-recording",
+    "transitions",
+    "vfx",
+    "color-grading",
+    "mcp-server",
     "ffmpeg",
-    "playwright",
-    "gsap",
-    "reels",
+    "hyperframes",
     "cursor",
     "skills"
   ],

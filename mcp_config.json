@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "video-editor-mcp": {
+      "command": "node",
+      "args": [
+        "scripts/video-editor-mcp.mjs"
+      ]
+    }
+  }
+}
