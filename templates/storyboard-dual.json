@@ -1,0 +1,55 @@
+{
+  "project": "Product Launch Promo & Vertical Reel",
+  "version": "1.0.0",
+  "deliverables": {
+    "widescreen": { "width": 1920, "height": 1080, "fps": 30, "targetLufs": -16.0, "maxTruePeakDbtp": -1.5 },
+    "mobileReel": { "width": 1080, "height": 1920, "fps": 30, "targetLufs": -14.0, "maxTruePeakDbtp": -1.0 }
+  },
+  "acts": [
+    {
+      "id": "act-0-hook",
+      "title": "Cold Open Hook",
+      "startSec": 0.0,
+      "durationSec": 4.5,
+      "visual": "Kinetic headline + crisp brand lockup",
+      "camera": "Static center lock",
+      "sfx": "ui-pop.mp3 @ 0.54s (Lane 3)"
+    },
+    {
+      "id": "act-1-plain-baseline",
+      "title": "Readable Original Source & Live Before Execution",
+      "startSec": 4.5,
+      "durationSec": 24.0,
+      "visual": "Slow 125 px/s code walkthrough + real unedited live app capture",
+      "camera": ".cam-wrap punch-in scale 1.2x on focal result card",
+      "sfx": "whoosh-1.mp3 peak-aligned to 4.5s cut (Lane 3)"
+    },
+    {
+      "id": "act-2-live-proof-and-diff",
+      "title": "Live Workflow + Slow Before/After Split Diff + After Execution Proof",
+      "startSec": 28.5,
+      "durationSec": 48.0,
+      "visual": "1.0x real-time UI recording + synchronized slow split diff + verified parity matrix",
+      "camera": ".cam-wrap pan to action button + 3.8s spotlight callout",
+      "sfx": "whoosh-3.mp3 + ui-pop.mp3 on parity badges (Lanes 3 & 4)"
+    },
+    {
+      "id": "act-3-platform-tour",
+      "title": "Full Platform & Ecosystem Tour",
+      "startSec": 76.5,
+      "durationSec": 18.0,
+      "visual": "Subtle Ken Burns drift (1.0 -> 1.05, immediateRender: false) across key dashboards",
+      "camera": "Gentle vertical drift -12px",
+      "sfx": "whoosh-2.mp3 on segment transitions (Lane 3)"
+    },
+    {
+      "id": "act-4-cta-outro",
+      "title": "Hero End Card & Call to Action",
+      "startSec": 94.5,
+      "durationSec": 6.5,
+      "visual": "Brand mark, URL, release version pill",
+      "camera": "Static high-contrast end card",
+      "sfx": "riser.mp3 @ 93.2s (Lane 3) + impact.mp3 @ 94.5s (Lane 4)"
+    }
+  ]
+}

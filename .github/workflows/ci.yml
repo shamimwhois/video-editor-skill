@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validate Video Editor Skill Plugin, Manifests & CLI
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
+      - name: Verify no secret or private key files are tracked
+        run: |
+          set -euo pipefail
+          FORBIDDEN="$(git ls-files | grep -E '(^\.env($|\.(?!example$|sample$))|\.pem$|\.key$|credentials\.json$|auth\.json$)' -P || true)"
+          if [ -n "$FORBIDDEN" ]; then
+            echo "::error::Tracked sensitive file(s) detected: $FORBIDDEN"
+            exit 1
+          fi
+
+      - name: Run plugin validator and CLI smoke tests
+        run: node scripts/validate-plugin.mjs

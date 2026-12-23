@@ -1,0 +1,21 @@
+{
+  "name": "video-editor-skill",
+  "displayName": "Video Editor Skill — Pro Video Production, Course & Multi-Format Editing Studio",
+  "version": "1.0.0",
+  "description": "End-to-end AI video production, course/tutorial editing, Playwright live capture, HyperFrames + GSAP programmable motion graphics, slow readable code reviews, broadcast EBU R128 sound design, dual-format 16:9 + 9:16 Reels mastering, and automated frame-accurate visual QC.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Shamim",
+    "url": "https://github.com/shamimwhois"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shamimwhois/video-editor-skill"
+  },
+  "homepage": "https://github.com/shamimwhois/video-editor-skill#readme",
+  "suggestedPrompts": [
+    "Produce a complete 16:9 promo film and 9:16 mobile reel for this app with live Playwright capture, slow before-vs-after code reviews, peak-aligned SFX, and visual QC",
+    "Design and produce a structured video course module with lesson beat sheets, slow readable code walkthroughs, chapters.txt, SRT/VTT captions, and -16 LUFS audio mastering",
+    "Audit my rendered MP4 with the video QC checklist: check ffprobe specs, EBU R128 loudness, black frames, mobile safe zones, and generate a 4x3 visual contact sheet"
+  ]
+}

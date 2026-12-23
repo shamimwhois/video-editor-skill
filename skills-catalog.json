@@ -1,0 +1,94 @@
+{
+  "name": "video-editor-skill",
+  "displayName": "Video Editor Skill — Pro Video Production, Course & Multi-Format Editing Studio",
+  "version": "1.0.0",
+  "repository": "https://github.com/shamimwhois/video-editor-skill",
+  "license": "MIT",
+  "bundles": {
+    "full": [
+      "video-production-pipeline",
+      "course-and-tutorial-production",
+      "playwright-screen-capture",
+      "motion-graphics-and-code-review",
+      "audio-sound-design-and-mastering",
+      "multi-format-reels-and-ffmpeg",
+      "video-qc-and-delivery"
+    ],
+    "promo": [
+      "video-production-pipeline",
+      "playwright-screen-capture",
+      "motion-graphics-and-code-review",
+      "audio-sound-design-and-mastering",
+      "multi-format-reels-and-ffmpeg",
+      "video-qc-and-delivery"
+    ],
+    "course": [
+      "video-production-pipeline",
+      "course-and-tutorial-production",
+      "playwright-screen-capture",
+      "motion-graphics-and-code-review",
+      "audio-sound-design-and-mastering",
+      "video-qc-and-delivery"
+    ]
+  },
+  "skills": [
+    {
+      "name": "video-production-pipeline",
+      "path": "skills/video-production-pipeline/SKILL.md",
+      "category": "Orchestration",
+      "summary": "Master 7-stage video production workflow from creative brief and timed beat sheet to capture, compositing, sound mastering, multi-format delivery, and frame-accurate QC."
+    },
+    {
+      "name": "course-and-tutorial-production",
+      "path": "skills/course-and-tutorial-production/SKILL.md",
+      "category": "Education & Courses",
+      "summary": "Complete online course and technical tutorial editing workflow: curriculum blueprinting, lesson beat templates, slow readable code walkthroughs, captions, chapters, and thumbnails."
+    },
+    {
+      "name": "playwright-screen-capture",
+      "path": "skills/playwright-screen-capture/SKILL.md",
+      "category": "Capture",
+      "summary": "Studio-grade Playwright Chromium screen capture for 16:9 desktop and 9:16 mobile with injected cursor/touch ripples, real before-vs-after execution proofs, and CFR normalization."
+    },
+    {
+      "name": "motion-graphics-and-code-review",
+      "path": "skills/motion-graphics-and-code-review/SKILL.md",
+      "category": "Motion & Visuals",
+      "summary": "Deterministic HyperFrames + GSAP compositions, .cam-wrap zoom choreography, 115-140 px/s slow code walkthroughs, before-vs-after split diffs, spotlight callouts, and lower-thirds."
+    },
+    {
+      "name": "audio-sound-design-and-mastering",
+      "path": "skills/audio-sound-design-and-mastering/SKILL.md",
+      "category": "Audio & SFX",
+      "summary": "Multi-lane zero-overlap audio architecture, sonic-peak aligned SFX, voiceover sidechain ducking, two-pass EBU R128 loudnorm (-16/-14 LUFS), and AUDIO-CREDITS.md provenance."
+    },
+    {
+      "name": "multi-format-reels-and-ffmpeg",
+      "path": "skills/multi-format-reels-and-ffmpeg/SKILL.md",
+      "category": "Mastering & FFmpeg",
+      "summary": "Native dual-format 16:9 widescreen + 9:16 vertical Reels/Shorts/TikTok + 1:1 square production, platform safe-zone geometry, and cross-platform FFmpeg filter_complex recipes."
+    },
+    {
+      "name": "video-qc-and-delivery",
+      "path": "skills/video-qc-and-delivery/SKILL.md",
+      "category": "Quality Assurance",
+      "summary": "Automated pre-delivery QC gate: ffprobe codec verification, EBU R128 loudness audit, black/freeze/silence scans, 4x3 contact sheets, keyframe inspection, and delivery bundle packaging."
+    }
+  ],
+  "agents": [
+    {
+      "name": "video-director-editor",
+      "path": "agents/video-director-editor.md",
+      "role": "Full-Pipeline Video Director, Course Producer & Motion Editor"
+    },
+    {
+      "name": "video-qc-auditor",
+      "path": "agents/video-qc-auditor.md",
+      "role": "Read-Only Broadcast Video, Pacing, Safe-Zone & Audio QC Auditor"
+    }
+  ],
+  "rules": ["rules/AGENTS.md"],
+  "docs": [
+    "docs/architecture/complete-video-production-workflow.md"
+  ]
+}

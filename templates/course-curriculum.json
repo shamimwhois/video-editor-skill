@@ -1,0 +1,33 @@
+{
+  "courseTitle": "Production Full-Stack Engineering Course",
+  "version": "1.0.0",
+  "videoSpec": {
+    "resolution": "1920x1080",
+    "fps": 30,
+    "codeScrollSpeedPxPerSec": 120,
+    "voiceoverTargetLufs": -16.0,
+    "bgmDuckDbUnderVoice": -15,
+    "captionMaxCharsPerLine": 42
+  },
+  "modules": [
+    {
+      "moduleId": "m01",
+      "title": "Module 01 — Architecture & Foundations",
+      "lessons": [
+        {
+          "lessonId": "m01-l01",
+          "title": "System Blueprint & Project Setup",
+          "targetMinutes": 7.5,
+          "beats": [
+            { "name": "Outcome Hook (Live Working Demo)", "start": "00:00", "durationSec": 18 },
+            { "name": "Lesson Title Card & Learning Objectives", "start": "00:18", "durationSec": 5 },
+            { "name": "Architecture Diagram Walkthrough", "start": "00:23", "durationSec": 62 },
+            { "name": "Guided Live Implementation (120 px/s Code)", "start": "01:25", "durationSec": 265 },
+            { "name": "Automated Test & Browser Verification", "start": "05:50", "durationSec": 70 },
+            { "name": "Recap Bullets & Practice Challenge", "start": "07:00", "durationSec": 30 }
+          ]
+        }
+      ]
+    }
+  ]
+}

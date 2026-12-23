@@ -1,0 +1,20 @@
+---
+description: Pro Video Production, Course Editing, HyperFrames/GSAP Motion Graphics, Playwright Screen Capture, Broadcast EBU R128 Audio & Dual-Format 16:9 + 9:16 Reels Guardrails
+alwaysApply: true
+---
+
+# Video Editor Skill — Cursor Always-On Guardrails
+
+Follow all 12 production video engineering guardrails in `rules/AGENTS.md`:
+1. Start every video or course module with a timed beat sheet (`start`, `duration`, aspect ratio, audio cue).
+2. Apply GSAP/CSS camera punch-in zooms strictly on `.cam-wrap` wrappers — never directly on `<video>`.
+3. Register deterministic seekable timelines paused on `window.__timelines[id] = gsap.timeline({ paused: true })` (zero `Date.now()`, zero `Math.random()`, `immediateRender: false` on Ken Burns).
+4. Pace code walkthroughs and split diffs at `115–140 px/s` with 3-phase cadence (opening hold `1.6–3.8s`, linear glide, final hold `1.5–2.2s`) and `>= 3.5s` spotlight callouts.
+5. Prove real execution before and after edits — never fake runtime outputs.
+6. Inject visible studio cursor/touch ripple indicators in Playwright captures and normalize raw WebM to CFR `30/60fps` `yuv420p`.
+7. Separate Voiceover, BGM, Primary Transition SFX, and Climax Impact SFX onto non-overlapping lanes with exact sonic-peak alignment (`start = cut_time - peak_offset`).
+8. Master stereo 48 kHz audio with two-pass EBU R128 `loudnorm` (`-16 LUFS / -1.5 dBTP` for courses/YouTube, `-14 LUFS / -1.0 dBTP` for Reels) and document attribution in `AUDIO-CREDITS.md`.
+9. Capture true native vertical (`9:16`) Reels and keep text/CTAs inside safe zones (`top >= 150px`, `bottom >= 300px`, `right >= 120px`, `left >= 48px`).
+10. Keep recordings zero-leak (no `.env`, real keys, tokens, or personal data on screen).
+11. Ship `chapters.txt`, `.srt`/`.vtt` captions (`<= 42 chars/line`, `<= 17 chars/s`), and HarfBuzz/HTML-shaped UTF-8 scripts (Bengali, Arabic, Hindi, CJK).
+12. Inspect `ffprobe`, EBU R128 loudness, `blackdetect`, and a `4×3` visual contact sheet before handoff.

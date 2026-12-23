@@ -1,0 +1,79 @@
+{
+  "name": "video-editor-skill",
+  "version": "1.0.0",
+  "description": "Universal Multi-IDE AI Video Production, Course Editing, Playwright Live Capture, HyperFrames + GSAP Motion Graphics, Broadcast Sound Design, Dual-Format 16:9 + 9:16 Reels & Visual QC Plugin (Antigravity, Claude Code, Cursor, Codex, OpenCode, Gemini CLI & npx skills add).",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Shamim",
+    "url": "https://github.com/shamimwhois"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shamimwhois/video-editor-skill.git"
+  },
+  "homepage": "https://github.com/shamimwhois/video-editor-skill#readme",
+  "bugs": {
+    "url": "https://github.com/shamimwhois/video-editor-skill/issues"
+  },
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./catalog": "./skills-catalog.json"
+  },
+  "bin": {
+    "video-editor-skill": "./bin/video-editor-skill.mjs"
+  },
+  "files": [
+    "bin/",
+    "index.js",
+    "skills-catalog.json",
+    "plugin.json",
+    "gemini-extension.json",
+    "AGENTS.md",
+    "GEMINI.md",
+    "LICENSE",
+    "README.md",
+    "CHANGELOG.md",
+    ".claude-plugin/",
+    ".cursor-plugin/",
+    ".codex-plugin/",
+    ".cursor/",
+    ".opencode/",
+    "skills/",
+    "agents/",
+    "rules/",
+    "scripts/",
+    "templates/",
+    "assets/",
+    "docs/"
+  ],
+  "scripts": {
+    "validate": "node scripts/validate-plugin.mjs",
+    "list-skills": "node bin/video-editor-skill.mjs list",
+    "pacing": "node bin/video-editor-skill.mjs pacing",
+    "scaffold": "node bin/video-editor-skill.mjs scaffold"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": [
+    "video-editing",
+    "video-production",
+    "course-production",
+    "hyperframes",
+    "ffmpeg",
+    "playwright",
+    "gsap",
+    "motion-graphics",
+    "reels",
+    "shorts",
+    "sound-design",
+    "loudnorm",
+    "agent-skills",
+    "antigravity-plugin",
+    "claude-code-plugin",
+    "cursor-plugin",
+    "codex-plugin"
+  ]
+}

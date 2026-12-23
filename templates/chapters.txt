@@ -1,0 +1,5 @@
+00:00 Hook & Finished Outcome Preview
+00:18 Architecture & Core Concept
+01:25 Live Implementation Walkthrough
+05:50 Live Runtime & Test Verification
+07:00 Key Takeaways & Next Steps
